@@ -1,0 +1,21 @@
+.env
+state.json
+.no-mcp.json
+__pycache__/
+*.pyc
+.env.local
+leads.json
+*.xlsx
+
+browser-profile/
+jarvis-claude-raw.log
+state.json
+hud-profile/
+
+# private: never publish
+*.log
+.env.*
+!.env.example
+.claude/
+node_modules/
+
